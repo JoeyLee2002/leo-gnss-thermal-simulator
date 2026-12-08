@@ -197,3 +197,6 @@ function value=getField(source,key,fallback)
 value=fallback;
 if isstruct(source) && isscalar(source) && isfield(source,key), value=source.(key); end
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

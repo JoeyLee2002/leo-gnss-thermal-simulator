@@ -101,3 +101,6 @@ if ~isnumeric(value) || ~isscalar(value) || ~isfinite(value) ...
         '%s must be a positive integer.', name);
 end
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

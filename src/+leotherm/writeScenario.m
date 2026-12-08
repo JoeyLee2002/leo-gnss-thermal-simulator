@@ -44,3 +44,6 @@ writetable(networkTable, fullfile(outDir, 'network_nodes.csv'));
 writematrix(result.network.conductanceWK, fullfile(outDir, 'conductance_w_k.csv'));
 end
 
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

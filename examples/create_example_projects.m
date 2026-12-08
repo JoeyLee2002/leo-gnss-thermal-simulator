@@ -82,8 +82,11 @@ projects(end + 1) = projectEntry(projectDir, '04_telemetry_validation.mat', ...
 
 % 5. A geometry project covering both surface and volume input paths.
 app.TelemetryWorkspace.setWorkflow('orbit');
-objPath = fullfile(root, 'examples', 'assets', 'example_tetrahedron.obj');
-mshPath = fullfile(root, 'examples', 'assets', 'example_two_tetrahedra.msh');
+originalDirectory = pwd;
+restoreDirectory = onCleanup(@() cd(originalDirectory));
+cd(root);
+objPath = fullfile('examples', 'assets', 'example_tetrahedron.obj');
+mshPath = fullfile('examples', 'assets', 'example_two_tetrahedra.msh');
 app.loadSurfaceMesh(objPath, 1);
 app.setSurfaceMeshThermal(10000 * ones(4, 1), 293.15 * ones(4, 1), zeros(4), ...
     'example_declared_mesh_inputs');
@@ -104,7 +107,7 @@ projects(end + 1) = projectEntry(projectDir, '05_3d_geometry.mat', ...
 % 6. A runnable, explicit one-way surface-volume coupling example.
 % The surface and volume meshes are conforming by construction. Contact and
 % fixed-temperature inputs are declared explicitly; nothing is inferred.
-coupledSurfacePath = fullfile(root, 'examples', 'assets', 'example_coupled_surface.obj');
+coupledSurfacePath = fullfile('examples', 'assets', 'example_coupled_surface.obj');
 app.loadSurfaceMesh(coupledSurfacePath, 1);
 app.setSurfaceMeshThermal(10000 * ones(6, 1), 293.15 * ones(6, 1), zeros(6), ...
     'example_declared_coupled_surface_inputs');

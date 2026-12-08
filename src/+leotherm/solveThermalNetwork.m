@@ -255,3 +255,6 @@ emittedW = emission .* (temperatureK.^4 - spaceFourth);
 netW = externalW + internalW + conductiveW - emittedW + boundaryGT - boundaryG .* temperatureK;
 rate = netW ./ capacity;
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

@@ -174,3 +174,6 @@ result.provenance.boundaryPolicy = 'prescribed_reservoir_temperature_left_hold_n
 result.provenance.boundaryHeatSampling = 'instantaneous_right_sample_not_integrated_energy';
 result.provenance.sourceRows = height(data.rawTable);
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

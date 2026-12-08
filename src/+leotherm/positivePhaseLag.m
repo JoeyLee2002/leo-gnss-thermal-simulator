@@ -37,3 +37,6 @@ end
 [~, index] = max(score);
 lagS = (index - 1) * dt;
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

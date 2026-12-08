@@ -66,3 +66,6 @@ audit=struct('totalRows',numel(good),'validDriverRows',sum(good),'segmentCount',
     'ready',complete && ~isempty(lengths) && initialOK,'codes',codes,'acceptedDriverMask',good, ...
     'scope','mapping_and_driver_screen_only_not_solver_or_physical_validation');
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

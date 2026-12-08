@@ -237,3 +237,6 @@ if ~ischar(value) || ~isrow(value) || isempty(strtrim(value))
 end
 value = char(value);
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

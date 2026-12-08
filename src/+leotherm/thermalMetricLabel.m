@@ -100,3 +100,6 @@ end
 function value=pick(language,zh,en)
 if strcmp(language,'zh'), value=zh; else, value=en; end
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

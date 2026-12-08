@@ -71,3 +71,6 @@ loads = struct('directSolarW', direct, 'albedoW', albedo, 'earthIRW', earthIR, .
     'faceVisibleFraction', solarVisibility, 'selfShadowing', selfShadowing, ...
     'shadowDiagnostics', shadowDiagnostics, 'mode', 'face_environment_preview');
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

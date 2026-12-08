@@ -97,3 +97,6 @@ end
 function out = ternary(condition, yesValue, noValue)
 if condition, out = yesValue; else, out = noValue; end
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

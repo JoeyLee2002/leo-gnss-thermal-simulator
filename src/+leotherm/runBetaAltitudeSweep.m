@@ -117,3 +117,6 @@ else
     value = sprintf('%s: %s', exception.identifier, exception.message);
 end
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

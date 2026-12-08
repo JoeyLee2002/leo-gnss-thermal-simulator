@@ -18,3 +18,6 @@ task = struct('schema', 'leotherm.pipeline_task.v1', ...
         'settings', leotherm.deviceCalibrationOptions), ...
     'language', 'zh');
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

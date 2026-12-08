@@ -1,16 +1,14 @@
 # LEO GNSS Thermal Simulator
 
-**Current release: [LEOTherm v1.5](https://github.com/JoeyLee2002/leo-gnss-thermal-simulator/releases/tag/v1.5).**
+**Current release: [LEOTherm v1.6](https://github.com/JoeyLee2002/leo-gnss-thermal-simulator/releases/tag/v1.6).**
 
-Download the [Windows application with illustrated manuals](https://github.com/JoeyLee2002/leo-gnss-thermal-simulator/releases/download/v1.5/LEOTherm_1.5_windows_release_illustrated.zip), extract the whole ZIP, and open `START_HERE.html` before launching `LEOTherm.exe`. Install free **MATLAB Runtime R2021b** separately; a MATLAB licence is not required for this executable. The package does not bundle Runtime.
+Download the [Windows application with illustrated manuals](https://github.com/JoeyLee2002/leo-gnss-thermal-simulator/releases/download/v1.6/LEOTherm_1.6_windows_release_illustrated.zip), extract the whole ZIP, and open `START_HERE.html` before launching `LEOTherm.exe`. Install free **MATLAB Runtime R2021b** separately; a MATLAB licence is not required for this executable. The package does not bundle Runtime.
+
+**[v1.6 model setup, dependencies and verification](docs/v1.6.md)** · [Numerical results](studies/softwarex/evidence16/) · [Release notes](patches/PATCH_v1.6.md)
+
+The illustrated 1.5 controls remain applicable. Historical screenshots and tests retain their version. Current spatial support includes one-way surface power transfer and tetrahedral conduction, without temperature feedback.
 
 [English illustrated user manual](docs/quickstart_v1.5.md) · [中文图解用户手册](docs/usage_v1.5_zh.md) · [English paper reproduction](docs/reproduce_paper_v1.5.md) · [中文论文复现](docs/reproduce_paper_v1.5_zh.md)
-
-Each user manual has 13 annotated figures; each paper-reproduction guide has four. Offline HTML and PDF editions are included in the download. Local module buttons compute only their own page; the separate complete-task area runs selected stages and generates a report. See the [release verification record](docs/verification_v1.5_release.md) and [illustrated-manual patch notes](patches/PATCH_v1.5_illustrated_manuals.md).
-
-v1.5 provides bilingual progress, cooperative stop/close, ASCII artifact names, native chooser restoration and hidden report figures. The release record contains 444 completed tests, seven direct Runtime check modes and a completed 40-job paper study. It separately documents MATLAB development-host teardown failures rather than counting them as successful runs.
-
-Advanced pages and charts load on demand. The illustrated package preserves the tested executable byte-for-byte; Runtime itself is not modified.
 
 ## Use the Current Version
 
@@ -18,11 +16,11 @@ From MATLAB at the repository root, run `addpath('src')`, then `leotherm.runPape
 In the GUI, select **Paper: reference task and 36 cases** on Quick start, click **Reproduce paper and report**, and choose the output location.
 The Windows executable requires free MATLAB Runtime R2021b, not a MATLAB license.
 
+## Historical documentation (see the v1.6 guide for current scope)
+
 [English sample report](examples/reports/thermal_report_v1.5_en.pdf) · [中文报告](examples/reports/thermal_report_v1.5_zh.pdf) · [Patch notes](patches/PATCH_v1.5.md) · [Verification record](docs/verification_v1.5.md)
 
-## Historical Releases
-
-The [v1.2.10 archive](https://github.com/JoeyLee2002/leo-gnss-thermal-simulator/tree/v1.2.10), including its 381-test verification record, remains unchanged. Use v1.5 and its current illustrated instructions for new runs. Earlier tagged source, study data and releases are retained for reproducibility.
+Older verification records apply to their named releases only.
 Download the Windows application package from Assets and use the free MATLAB Runtime R2021b.
 A MATLAB license is not required. Existing compatible Runtime installations can be reused.
 The older no-installer bundle contains application 1.2.1, not this release;

@@ -35,3 +35,6 @@ scenario.environment.freezeSunAtEpoch = false;
 scenario.integration.minimumTemperatureK = 100.0;
 scenario.integration.maximumTemperatureK = 500.0;
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

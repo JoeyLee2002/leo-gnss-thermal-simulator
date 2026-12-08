@@ -56,3 +56,6 @@ end
 item=struct('stage','paper_study','titleZh','轨道条件与等效热导：36 工况研究','titleEn','Orbit and effective thermal conductance: 36-case study', ...
     'linesZh',{zh},'linesEn',{en},'figureStem','publication_paper_study','charts',charts);
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

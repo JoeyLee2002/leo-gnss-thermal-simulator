@@ -57,3 +57,6 @@ switch name
     otherwise, value = ['Custom node: ' name];
 end
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

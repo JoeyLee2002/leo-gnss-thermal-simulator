@@ -61,3 +61,6 @@ end
 if ~isfield(c, 'solarAbsorptivity'), c.solarAbsorptivity = 0; end
 if ~isfield(c, 'irEmissivity'), c.irEmissivity = 0; end
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

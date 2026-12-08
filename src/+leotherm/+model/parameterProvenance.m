@@ -51,3 +51,6 @@ out = base;
 names = fieldnames(extra);
 for k = 1:numel(names), out.(names{k}) = extra.(names{k}); end
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

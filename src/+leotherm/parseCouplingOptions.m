@@ -52,3 +52,6 @@ if isempty(value) || ~isscalar(value) || ~isfinite(value) || value <= 0
     error('leotherm:InvalidCouplingOptions', '%s must be one positive finite scalar.', name);
 end
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

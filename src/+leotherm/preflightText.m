@@ -27,3 +27,6 @@ labels=en; if strcmp(leotherm.normalizeLanguage(language),'zh'), labels=zh; end
 text=string(codes);
 for k=1:numel(keys), text(string(codes)==keys(k))=labels(k); end
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

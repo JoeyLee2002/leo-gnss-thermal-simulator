@@ -100,3 +100,6 @@ end
         leotherm.writeJsonAtomic(file,status);
     end
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

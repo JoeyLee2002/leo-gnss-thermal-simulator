@@ -27,3 +27,6 @@ frame(:,1,1) = 1-2*(y.^2+z.^2); frame(:,1,2) = 2*(x.*y+w.*z); frame(:,1,3) = 2*(
 frame(:,2,1) = 2*(x.*y-w.*z); frame(:,2,2) = 1-2*(x.^2+z.^2); frame(:,2,3) = 2*(y.*z+w.*x);
 frame(:,3,1) = 2*(x.*z+w.*y); frame(:,3,2) = 2*(y.*z-w.*x); frame(:,3,3) = 1-2*(x.^2+y.^2);
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

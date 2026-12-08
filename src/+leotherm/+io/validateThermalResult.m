@@ -131,3 +131,6 @@ else
     d = datetime([tok{1} '.' frac 'Z'],'InputFormat','yyyy-MM-dd''T''HH:mm:ss.SSSXXX','TimeZone','UTC','Locale','en_US');
 end
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

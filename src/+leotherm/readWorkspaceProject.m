@@ -32,3 +32,6 @@ if ~istable(state.sweep) || ~isstruct(state.scanSettings) ...
     error('leotherm:ProjectFormat','Invalid workspace section types.');
 end
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

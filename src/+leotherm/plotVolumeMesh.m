@@ -53,3 +53,6 @@ sortedFaces = sort(allFaces, 2);
 [~, ~, groups] = unique(sortedFaces, 'rows'); counts = accumarray(groups, 1);
 faces = allFaces(counts(groups) == 1, :);
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

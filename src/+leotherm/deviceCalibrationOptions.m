@@ -47,3 +47,6 @@ if ~isstruct(settings.solverSettings) || ~isscalar(settings.solverSettings)
     error('leotherm:DeviceCalibrationOptions','solverSettings must be one structure.');
 end
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

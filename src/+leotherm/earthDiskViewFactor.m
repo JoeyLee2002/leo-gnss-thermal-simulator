@@ -32,3 +32,6 @@ for k = 1:order
 end
 factor = min(1,max(0,factor));
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

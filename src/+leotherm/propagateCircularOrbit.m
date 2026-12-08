@@ -65,3 +65,6 @@ function out = clamp(in, low, high)
 out = min(max(in, low), high);
 end
 
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

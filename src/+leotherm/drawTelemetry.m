@@ -62,3 +62,6 @@ end
 function value = pick(language, chinese, english)
 if strcmp(language, 'zh'), value = chinese; else, value = english; end
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

@@ -33,3 +33,6 @@ end
 function value = choose(zh, chinese, english)
 if zh, value = chinese; else, value = english; end
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

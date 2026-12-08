@@ -9,3 +9,6 @@ if isempty(response), return; end
 out=leotherm.orbitalHarmonicResponse(result.timeS,sum(result.loads.totalExternalW,2), ...
     result.temperatureK(:,response),result.orbit.periodS);
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

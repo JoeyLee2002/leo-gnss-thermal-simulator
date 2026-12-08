@@ -154,3 +154,6 @@ md.update(int8(uint8(encoded)));
 bytes = typecast(md.digest(), 'uint8');
 digest = lower(reshape(dec2hex(bytes, 2)', 1, []));
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

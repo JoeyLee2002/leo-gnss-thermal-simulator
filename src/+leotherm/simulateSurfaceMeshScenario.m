@@ -101,3 +101,6 @@ metrics = struct('faceTemperatureMinK', min(temperatureK, [], 1)', ...
     'faceTemperatureSpanK', max(temperatureK, [], 1)' - min(temperatureK, [], 1)', ...
     'totalExternalEnergyJ', trapz(timeS, sum(externalW, 2)));
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

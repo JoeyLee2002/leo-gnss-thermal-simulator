@@ -13,3 +13,6 @@ style.legendSize = 9;
 style.widthCm = 18.3;
 style.resolution = 300;
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

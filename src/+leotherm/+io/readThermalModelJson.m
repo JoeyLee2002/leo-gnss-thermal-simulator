@@ -23,3 +23,6 @@ end
 function value = fieldOr(s, field, fallback)
 if isstruct(s) && isfield(s,field), value = s.(field); else, value = fallback; end
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

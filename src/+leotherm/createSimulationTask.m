@@ -19,3 +19,6 @@ task.geometry = geometry;
 task.volumeMesh = volumeMesh;
 task.inputFingerprint = '';
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

@@ -162,3 +162,6 @@ while ~feof(fid)
 end
 value = string(lower(reshape(dec2hex(typecast(md.digest(),'uint8'),2)',1,[])));
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

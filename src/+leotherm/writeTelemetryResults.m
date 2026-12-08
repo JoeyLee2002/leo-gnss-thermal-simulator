@@ -68,3 +68,6 @@ fprintf(fid, '%s', jsonencode(metadata, 'PrettyPrint', true));
 leotherm.writeTelemetrySummary(result, report, data, ...
     fullfile(outputDirectory, ['validation_summary_' language '.md']), language);
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

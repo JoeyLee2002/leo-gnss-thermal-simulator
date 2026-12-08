@@ -30,3 +30,6 @@ if any(partial)
 end
 visible = min(max(visible, 0), 1);
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

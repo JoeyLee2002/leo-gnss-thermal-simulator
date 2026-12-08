@@ -79,3 +79,6 @@ f = struct('network', network, 'trueNetwork', trueNetwork, ...
     'noiseK', noiseK, 'dayIndex', dayIndex, 'elapsedS', elapsedS, ...
     'samplesPerDay', samplesPerDay, 'dayCount', dayCount);
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

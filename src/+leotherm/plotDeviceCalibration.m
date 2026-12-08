@@ -104,3 +104,6 @@ paths = [string(fullfile(directory,[name '.png']));string(fullfile(directory,[na
 exportgraphics(fig,paths(1),'Resolution',180);
 exportgraphics(fig,paths(2),'ContentType','vector');
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

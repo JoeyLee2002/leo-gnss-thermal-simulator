@@ -64,3 +64,6 @@ end
 function output = normalizeRows(input)
 output = input ./ vecnorm(input, 2, 2);
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

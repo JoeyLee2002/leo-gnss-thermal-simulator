@@ -13,3 +13,6 @@ if nargout == 0
         leotherm.version, sum([results.Passed]), numel(results));
 end
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

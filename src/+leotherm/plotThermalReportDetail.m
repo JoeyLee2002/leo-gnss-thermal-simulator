@@ -176,3 +176,6 @@ end
 function out=pick(zh,a,b)
 if zh, out=a; else, out=b; end
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

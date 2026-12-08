@@ -210,3 +210,6 @@ end
 function out = num(x)
 if isfinite(x), out = sprintf('%.5g',x); else, out = 'NaN'; end
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

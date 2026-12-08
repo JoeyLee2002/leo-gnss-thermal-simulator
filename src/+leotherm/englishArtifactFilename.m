@@ -23,3 +23,6 @@ if isempty(output) || any(double(output)>126)
     error('leotherm:ArtifactFilename','Fallback filename must contain only ASCII characters.');
 end
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

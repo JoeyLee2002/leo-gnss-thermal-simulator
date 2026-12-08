@@ -52,3 +52,6 @@ end
 function removeTemporary(file)
 if isfile(file), delete(file); end
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

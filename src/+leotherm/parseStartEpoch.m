@@ -14,3 +14,6 @@ part = sscanf(text,'%f:%f:%f');
 epoch = datetime(year(dateValue),month(dateValue),day(dateValue),0,0,0,'TimeZone','UTC') ...
     + seconds(part(1)*3600+part(2)*60+part(3));
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

@@ -25,3 +25,6 @@ end
 error('leotherm:VersionRead', 'Cannot read VERSION after three attempts: %s', ...
     lastException.message);
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

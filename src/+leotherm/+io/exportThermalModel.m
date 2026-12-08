@@ -46,3 +46,6 @@ for k = 1:2:numel(varargin)
     end
 end
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

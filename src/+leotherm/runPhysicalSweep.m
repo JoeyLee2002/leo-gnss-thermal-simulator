@@ -87,3 +87,6 @@ if ~isnumeric(value) || isempty(value) || ~isvector(value) ...
         '%s must contain one or more finite real values.', label);
 end
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

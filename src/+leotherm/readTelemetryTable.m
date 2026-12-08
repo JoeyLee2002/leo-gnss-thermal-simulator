@@ -19,3 +19,6 @@ if height(raw) < 2
     error('leotherm:TelemetryFile', 'Telemetry must contain at least two data rows.');
 end
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

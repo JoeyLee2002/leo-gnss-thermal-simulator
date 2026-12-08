@@ -71,3 +71,6 @@ function matrix = connect(matrix, left, right, value)
 matrix(left, right) = value;
 matrix(right, left) = value;
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

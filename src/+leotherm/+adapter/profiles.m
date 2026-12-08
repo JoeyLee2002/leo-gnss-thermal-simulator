@@ -18,3 +18,6 @@ for k = 1:numel(names)
     profiles(k).note = notes{k};
 end
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

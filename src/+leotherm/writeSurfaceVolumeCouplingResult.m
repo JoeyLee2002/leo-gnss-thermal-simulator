@@ -25,3 +25,6 @@ writetable(series, fullfile(outDir, 'surface_volume_coupling_timeseries.csv'));
 metadata = struct('softwareVersion', leotherm.version, 'diagnostics', result.diagnostics);
 save(fullfile(outDir, 'surface_volume_coupling_metadata.mat'), 'metadata', '-v7.3');
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

@@ -13,3 +13,6 @@ c.sigma = 5.670374419e-8;         % W m^-2 K^-4
 c.deepSpaceTemperature = 3.0;     % K
 end
 
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

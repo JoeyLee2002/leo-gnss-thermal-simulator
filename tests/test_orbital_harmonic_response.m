@@ -13,6 +13,14 @@ verifyEqual(testCase,h.forcingAmplitudeW,3,'AbsTol',1e-10);
 verifyLessThan(testCase,h.halfWindowDifferenceS,1e-8);
 end
 
+function testWeakHalfDoesNotProduceStabilityScore(testCase)
+t=(0:800)'; x=sin(2*pi*t/100); y=300+x;
+y(t<=400)=300;
+h=leotherm.orbitalHarmonicResponse(t,x,y,100);
+verifyTrue(testCase,h.available);
+verifyTrue(testCase,isnan(h.halfWindowDifferenceS));
+end
+
 function testAdvanceAndTimeOriginArePreserved(testCase)
 t=(0:800)'; x=cos(2*pi*t/100); y=300+cos(2*pi*(t+12)/100);
 a=leotherm.orbitalHarmonicResponse(t,x,y,100);

@@ -167,3 +167,6 @@ if isnumeric(value)
 end
 value = char(string(value));
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

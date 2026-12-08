@@ -93,3 +93,6 @@ if any(lengths <= 0)
 end
 output = input ./ lengths;
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

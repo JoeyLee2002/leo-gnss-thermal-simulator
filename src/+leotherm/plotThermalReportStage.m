@@ -170,3 +170,6 @@ valid = isstruct(result) && isscalar(result) ...
     && ~isempty(result.timeS) && isnumeric(result.temperatureK) ...
     && size(result.temperatureK, 1) == numel(result.timeS);
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

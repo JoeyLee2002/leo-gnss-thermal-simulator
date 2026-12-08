@@ -18,3 +18,6 @@ end
 result.taskId = task.taskId;
 result.taskInputFingerprint = task.inputFingerprint;
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

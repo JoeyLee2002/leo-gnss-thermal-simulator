@@ -121,3 +121,6 @@ end
 function invalidFile(message)
 error('leotherm:InvalidVolumeMeshFile', '%s', message);
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

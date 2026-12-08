@@ -29,3 +29,6 @@ end
 raw = array2table(strings(0, numel(names)), 'VariableNames', names);
 writetable(raw, path);
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

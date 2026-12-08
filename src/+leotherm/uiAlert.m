@@ -6,3 +6,6 @@ parser=inputParser; addParameter(parser,'Icon','error'); parse(parser,varargin{:
 uiconfirm(parent,message,title,'Options',{label},'DefaultOption',1, ...
     'CancelOption',1,'Icon',parser.Results.Icon);
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

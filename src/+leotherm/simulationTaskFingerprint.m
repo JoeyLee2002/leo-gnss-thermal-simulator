@@ -9,3 +9,6 @@ digestBytes = digest.digest(bytes);
 digestBytes = typecast(int8(digestBytes), 'uint8');
 fingerprint = lower(reshape(dec2hex(digestBytes, 2).', 1, []));
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

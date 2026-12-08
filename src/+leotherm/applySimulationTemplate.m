@@ -49,3 +49,6 @@ end
 function value = fieldOr(source, name, fallback)
 if isfield(source, name) && ~isempty(source.(name)), value = source.(name); else, value = fallback; end
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

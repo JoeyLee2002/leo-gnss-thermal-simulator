@@ -71,3 +71,6 @@ end
 end
 function ok=isText(v), ok=ischar(v)||(isstring(v)&&isscalar(v)); end
 function value=ternary(test,a,b), if test, value=a; else, value=b; end, end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

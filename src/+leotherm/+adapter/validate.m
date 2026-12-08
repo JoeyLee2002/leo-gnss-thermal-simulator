@@ -63,3 +63,6 @@ if ~isfield(adapter.provenance, 'source') || isempty(adapter.provenance.source)
 end
 adapter.schema = 'leotherm.adapter.v1';
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

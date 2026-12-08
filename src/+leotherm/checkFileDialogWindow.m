@@ -67,3 +67,6 @@ end
 function deleteFigure(parent)
 if isgraphics(parent,'figure'), delete(parent); end
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

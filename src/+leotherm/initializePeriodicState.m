@@ -89,3 +89,6 @@ lengths = vecnorm(input, 2, 2);
 assert(all(lengths > 0), 'Cannot normalize a zero direction vector.');
 output = input ./ lengths;
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

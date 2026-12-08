@@ -6,3 +6,6 @@ if ~isstruct(fit) || ~isfield(fit,'converged') || ~isequal(fit.converged,true) .
         'The best calibration has not converged. Retain diagnostics; do not freeze or claim validation.');
 end
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

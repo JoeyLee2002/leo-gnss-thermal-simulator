@@ -24,3 +24,6 @@ for k=1:numel(legends)
         'Box','off','Interpreter','none');
 end
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

@@ -610,3 +610,6 @@ if ~isstruct(state), return; end
 if isfield(state, 'result'), result = state.result; end
 if isfield(state, 'report'), comparison = state.report; end
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

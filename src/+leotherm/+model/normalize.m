@@ -244,3 +244,6 @@ end
 value.enabled = logical(value.enabled);
 value.distribution = 'stratified_uniform';
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

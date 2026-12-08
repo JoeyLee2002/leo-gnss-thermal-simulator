@@ -129,3 +129,6 @@ end
 function invalid(message, varargin)
 error('leotherm:InvalidNetwork', message, varargin{:});
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

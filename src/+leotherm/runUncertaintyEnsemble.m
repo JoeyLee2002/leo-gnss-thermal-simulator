@@ -112,3 +112,6 @@ network.irEmissivity = min(max(base.irEmissivity * factors(5), 0), 1);
 network.name = sprintf('%s_uq', base.name);
 leotherm.validateNetwork(network);
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

@@ -123,3 +123,6 @@ at = find(abs(values-extreme) <= max(1e-12,1e-9*(max(values)-min(values))));
 % Permit two adjacent samples around one extremum, not plateaus or repeated peaks.
 yes = numel(at) == 1 || (numel(at) == 2 && diff(at) == 1);
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

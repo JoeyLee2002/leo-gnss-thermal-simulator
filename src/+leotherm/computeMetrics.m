@@ -40,6 +40,10 @@ harmonic=leotherm.orbitalHarmonicResponse(timeS,forcing,temperatureK(:,response)
 metrics.orbitalPhaseDelayS=harmonic.phaseDelayS;
 metrics.orbitalPhaseAvailable=harmonic.available;
 metrics.orbitalPhaseHalfWindowDifferenceS=harmonic.halfWindowDifferenceS;
+metrics.orbitalForcingAmplitudeW=harmonic.forcingAmplitudeW;
+metrics.orbitalResponseAmplitudeK=harmonic.responseAmplitudeK;
+metrics.orbitalForcingFitRmseW=harmonic.forcingFitRmseW;
+metrics.orbitalResponseFitRmseK=harmonic.responseFitRmseK;
 metrics.forcingToResponseLagS = metrics.forcingPeakToResponsePeakLagS;
 metrics.forcingToRfLagS = metrics.forcingToResponseLagS;
 codeBiasPeakLag = leotherm.orbitalPeakLagMetrics( ...
@@ -149,3 +153,6 @@ else
     value = median(values);
 end
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

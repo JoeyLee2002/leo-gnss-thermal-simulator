@@ -33,3 +33,6 @@ end
 fclose(fid);
 report = struct('path', char(filePath), 'jsonCharacters', numel(text), 'schema', model.schema);
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

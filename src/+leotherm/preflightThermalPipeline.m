@@ -130,3 +130,6 @@ catch exception
     audit.errorIdentifier = string(exception.identifier);
 end
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

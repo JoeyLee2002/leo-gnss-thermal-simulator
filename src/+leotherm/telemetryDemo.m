@@ -29,3 +29,6 @@ for k = nodes(:)'
     raw.(name) = result.temperatureK(:, k) + 0.2;
 end
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

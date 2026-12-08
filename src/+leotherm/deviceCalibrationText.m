@@ -40,3 +40,6 @@ values = en; if strcmp(language,'zh'), values = zh; end
 text = string(value);
 for k = 1:numel(codes), text(string(value) == codes(k)) = values(k); end
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

@@ -72,3 +72,6 @@ for k = 1:nEpoch
     body(k, :) = (dcm * direction(k, :)')';
 end
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

@@ -60,3 +60,6 @@ end
 function restoreDefaults(create,visible)
 set(groot,'DefaultFigureCreateFcn',create,'DefaultFigureVisible',visible);
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

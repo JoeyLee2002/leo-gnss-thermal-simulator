@@ -14,3 +14,6 @@ if cancelled
     error('leotherm:OperationCancelled','Operation stopped at a progress checkpoint.');
 end
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

@@ -44,3 +44,6 @@ fileCleanup = onCleanup(@() fclose(fid));
 fprintf(fid,'%s',jsonencode(record,'PrettyPrint',true));
 fprintf('STARTUP_CHECK_OK constructor_s=%.3f rendered_s=%.3f\n',record.constructorS,record.renderedS);
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

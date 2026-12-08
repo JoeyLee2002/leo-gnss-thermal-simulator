@@ -430,3 +430,6 @@ for k = 1:3
 end
 stages = vertcat(stageParts{:}); days = vertcat(dayParts{:}); samples = vertcat(sampleParts{:});
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

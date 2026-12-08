@@ -50,3 +50,6 @@ lengths = vecnorm(in, 2, 2);
 assert(all(lengths > 0), 'Cannot normalize a zero vector.');
 out = in ./ lengths;
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

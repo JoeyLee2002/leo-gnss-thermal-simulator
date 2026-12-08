@@ -297,3 +297,6 @@ switch code
         value = '未记录或未识别';
 end
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

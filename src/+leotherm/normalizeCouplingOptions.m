@@ -18,3 +18,6 @@ if isfield(options, 'volumeThermal') && ~isempty(options.volumeThermal)
 end
 leotherm.validateCouplingOptions(boundary, volumeMesh);
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

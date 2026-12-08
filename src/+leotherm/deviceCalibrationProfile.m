@@ -45,3 +45,6 @@ kind = repmat("unverified", count, 1);
 p.parameters = table(field, node, peer, unit, nominal, lower, upper, ...
     priorSigma, estimate, evidence, kind);
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

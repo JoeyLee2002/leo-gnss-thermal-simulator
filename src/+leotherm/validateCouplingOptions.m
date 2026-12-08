@@ -57,3 +57,6 @@ if nNode > 0 && any(values > nNode)
     error('leotherm:InvalidCouplingOptions', '%s contains a node outside the loaded volume mesh.', name);
 end
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

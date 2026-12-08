@@ -63,3 +63,6 @@ item = struct('stage','grid_refinement','titleZh','时间网格加密复核', ..
     'titleEn','Time-grid refinement audit','linesZh',{zh},'linesEn',{en}, ...
     'figureStem','detail_grid_refinement','charts',c);
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

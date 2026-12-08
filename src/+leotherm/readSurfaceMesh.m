@@ -162,3 +162,6 @@ cleanup = onCleanup(@() fclose(fid));
 bytes = fread(fid, Inf, '*uint8')';
 clear cleanup
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

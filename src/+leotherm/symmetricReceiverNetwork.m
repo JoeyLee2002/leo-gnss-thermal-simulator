@@ -30,3 +30,6 @@ network.conductanceWK(8, 7) = 1.35;
 leotherm.validateNetwork(network);
 end
 
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

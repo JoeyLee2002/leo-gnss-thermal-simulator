@@ -33,3 +33,6 @@ for k = 1:3
 end
 coverage = vertcat(parts{:});
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

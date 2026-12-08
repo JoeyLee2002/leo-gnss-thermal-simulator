@@ -22,3 +22,6 @@ end
 [~, order] = sort({templates.id});
 templates = templates(order);
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

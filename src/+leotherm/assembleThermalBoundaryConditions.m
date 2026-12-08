@@ -54,3 +54,6 @@ function v=expandPositive(x,n,label)
 if ~isnumeric(x)||~isvector(x)||(numel(x)~=1&&numel(x)~=n)||any(~isfinite(x(:)))||any(x(:)<=0), error('leotherm:InvalidThermalBoundary','%s must be positive finite scalar or node vector.',label); end
 if isscalar(x), v=repmat(x,n,1); else, v=x(:); end
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

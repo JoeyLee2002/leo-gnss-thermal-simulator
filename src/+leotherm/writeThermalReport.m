@@ -612,3 +612,6 @@ end
 function warnings = appendWarning(warnings, message)
 warnings = [warnings(:); {message}];
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

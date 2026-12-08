@@ -22,3 +22,6 @@ end
 ledger = struct('interfaces',entries,'nodePowerW',nodePower, ...
     'totalInternalPowerW',sum(nodePower),'maxCancellationResidualW',abs(sum(nodePower)));
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

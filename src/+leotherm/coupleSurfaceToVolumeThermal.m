@@ -111,3 +111,6 @@ keys = sort(allFaces, 2);
 [~, ~, groups] = unique(keys, 'rows'); counts = accumarray(groups, 1);
 triangles = allFaces(counts(groups) == 1, :); source = 'derived_exterior_tetra_facets';
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

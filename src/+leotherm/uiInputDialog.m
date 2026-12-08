@@ -49,3 +49,6 @@ end
 function deleteDialog(fig)
 if isgraphics(fig), delete(fig); end
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

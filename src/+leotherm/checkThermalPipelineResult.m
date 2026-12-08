@@ -50,3 +50,6 @@ if ~isempty(run.calibration) && ~run.calibration.passed
 end
 audit.passed = isempty(audit.errors);
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

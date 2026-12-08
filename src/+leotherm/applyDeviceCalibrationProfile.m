@@ -38,3 +38,6 @@ for k = 1:count
 end
 leotherm.validateNetwork(calibrated);
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

@@ -21,3 +21,6 @@ if strcmp(visible,'on') && ~strcmp(windowState,'minimized')
     parent.WindowState=windowState;
 end
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

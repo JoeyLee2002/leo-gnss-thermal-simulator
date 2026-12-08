@@ -54,3 +54,6 @@ if fid < 0, error('leotherm:CoupledExportFailed', 'Cannot write export manifest.
 cleanup = onCleanup(@() fclose(fid));
 fprintf(fid, '%s', jsonencode(manifest, 'PrettyPrint', true));
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

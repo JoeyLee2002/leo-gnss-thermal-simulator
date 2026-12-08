@@ -38,7 +38,12 @@ for k=1:2
     if k==1, at=t<=t(end)/2; else, at=t>=t(end)/2; end
     B=X(at,:).*sqrt(weights(at));
     zz=B\([x(at),y(at)].*sqrt(weights(at)));
-    ph(k)=angle(complex(zz(3,2),-zz(4,2))/complex(zz(3,1),-zz(4,1)));
+    components=complex(zz(3,:),-zz(4,:));
+    if any(abs(components)<=max(1e-8,1e-6*max(abs([x(at),y(at)]),[],1)))
+        ph(k)=NaN;
+    else
+        ph(k)=angle(components(2)/components(1));
+    end
 end
 out.halfWindowDifferenceS=abs(angle(exp(1i*(ph(2)-ph(1)))))*periodS/(2*pi);
 out.available=true; out.status='computed';
@@ -49,3 +54,6 @@ w=2*pi/p;
 X=[ones(size(t)),(t-mean(t))/(t(end)-t(1)), ...
     cos(w*t),sin(w*t),cos(2*w*t),sin(2*w*t),cos(3*w*t),sin(3*w*t)];
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

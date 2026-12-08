@@ -147,3 +147,6 @@ end
 gradient = gradient/max(1,abs(objectiveValue));
 value = max(abs(u-min(1,max(0,u-gradient))));
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

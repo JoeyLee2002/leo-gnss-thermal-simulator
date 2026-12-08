@@ -36,3 +36,6 @@ metadata = struct('softwareVersion', leotherm.version, 'formulation', model.form
     'material', model.material, 'solverDiagnostics', result.diagnostics);
 save(fullfile(outDir, 'volume_metadata.mat'), 'metadata', '-v7.3');
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

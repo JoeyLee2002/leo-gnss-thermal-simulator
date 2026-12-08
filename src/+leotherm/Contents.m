@@ -78,3 +78,6 @@
 %   calibrateTelemetry          - Training-only fit followed by frozen checks.
 %   writeDeviceCalibrationResults - Auditable bilingual device reports.
 %   plotDeviceCalibration       - Complete day/node plots with gap breaks.
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

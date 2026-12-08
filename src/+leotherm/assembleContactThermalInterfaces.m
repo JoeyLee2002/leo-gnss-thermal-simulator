@@ -81,3 +81,6 @@ if isfield(item,'name') && (ischar(item.name) || (isstring(item.name) && isscala
     name = char(item.name);
 end
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

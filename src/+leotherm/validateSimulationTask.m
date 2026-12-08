@@ -48,3 +48,6 @@ if isfield(task.calibration, 'resultStale') && task.calibration.resultStale
     audit.codes(end+1) = "calibration_result_stale";
 end
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

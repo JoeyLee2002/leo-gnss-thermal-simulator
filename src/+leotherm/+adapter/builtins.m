@@ -15,3 +15,6 @@ generic.provenance = struct('source', 'leotherm', 'description', ...
     'Canonical thermal-model and thermal-result exchange adapter.');
 adapters = leotherm.adapter.validate(generic);
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

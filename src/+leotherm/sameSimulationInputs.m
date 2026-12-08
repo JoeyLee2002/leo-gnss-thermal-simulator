@@ -17,3 +17,6 @@ end
 function s = withoutName(s)
 if isfield(s,'name'), s = rmfield(s,'name'); end
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

@@ -41,3 +41,6 @@ for k=1:numel(handles)
     x=x+widths(k)+gap;
 end
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

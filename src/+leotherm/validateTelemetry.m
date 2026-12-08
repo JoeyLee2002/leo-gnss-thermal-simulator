@@ -117,3 +117,6 @@ report.conclusion = ['Agreement assessment, not proof of physical correctness. '
     'This function does not fit parameters, offsets, gains, or time shifts. ' ...
     'Sensor uncertainty, calibration independence, and mission coverage require separate evidence.'];
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

@@ -40,3 +40,6 @@ if ~islogical(options.useInitialTemperature) || ~isscalar(options.useInitialTemp
     error('leotherm:TelemetryOptions', 'useInitialTemperature must be one logical value.');
 end
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT

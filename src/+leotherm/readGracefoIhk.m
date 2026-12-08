@@ -74,3 +74,6 @@ metadata = struct('source',char(path),'doi','10.5067/GFJPL-L1B04', ...
     'interpolation',false,'physicalValidationComplete',false, ...
     'header',char(header));
 end
+
+% SPDX-FileCopyrightText: 2026 LEO GNSS Thermal Simulator contributors
+% SPDX-License-Identifier: MIT
